@@ -1,6 +1,6 @@
 # Markdown Editor 🦊
 
-Ein interaktiver Markdown-Editor im Browser mit Live-Vorschau. Entwickelt mit Vanilla JavaScript, HTML und CSS.
+Ein interaktiver Markdown-Editor im Browser. Entwickelt mit Vanilla JavaScript, HTML und CSS.
 
 ## Features
 - **Eigener Regex-Parser:** Die Umwandlung von Markdown zu HTML erfolgt über selbstgeschriebene reguläre Ausdrücke (Regex).
