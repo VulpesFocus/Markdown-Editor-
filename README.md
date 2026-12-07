@@ -22,5 +22,5 @@ Ein interaktiver Markdown-Editor im Browser. Entwickelt mit Vanilla JavaScript, 
 
 ## Technologien
 - HTML5
-- CSS3 (Flexbox)
+- CSS3
 - Vanilla JavaScript (DOM-Manipulation, Regex, LocalStorage)
